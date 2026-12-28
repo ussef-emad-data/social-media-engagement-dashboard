@@ -1,6 +1,6 @@
 # Social Media Engagement Dashboard
 
-A Python analysis of 12,000 social media posts, with an interactive dashboard that runs in the browser.
+A Python analysis of 12,000 social media posts, with an interactive dashboard that runs in the browser. University team project. I built it end to end.
 
 ![Dashboard](screenshots/dashboard.jpg)
 
