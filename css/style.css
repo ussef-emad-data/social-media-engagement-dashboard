@@ -1,0 +1,170 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1f224f 0%, #3a165f 50%, #5b0f4e 100%);
+  color: #fff;
+}
+/* ===== DASHBOARD NAVBAR ===== */
+.dashboard-navbar {
+  background: linear-gradient(135deg, #1f224f, #3a165f, #5b0f4e);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Title */
+.dashboard-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+/* Gradient Text for Navbar Title */
+.dashboard-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+
+  background: linear-gradient(
+    90deg,
+    #ec4899,
+    /* pink */ #a855f7,
+    /* purple */ #22d3ee /* cyan */
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+nav .fa-chart-pie {
+  font-size: 2.2rem;
+
+  background: linear-gradient(
+    90deg,
+    #ec4899,
+    /* pink */ #9121f9 /* purple */,
+    #22d3ee /* cyan */
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtitle */
+.dashboard-subtitle {
+  font-size: 1rem;
+  color: #ec4899;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-navbar .container-fluid {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+.sta {
+  padding: 22px;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+.container-fluid .sta {
+  width: 23% !important;
+}
+.all-sta {
+  gap: 2% !important;
+  border-radius: 30% !important;
+}
+
+.sta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+.sta:nth-child(1) {
+  background: linear-gradient(135deg, #5a5f6a, #3c3f45);
+}
+.sta:nth-child(2) {
+  background: linear-gradient(135deg, #fbbf24, #f472b6);
+}
+.sta:nth-child(3) {
+  background: linear-gradient(135deg, #ef4444, #7c1d5f);
+}
+.sta:nth-child(4) {
+  background: linear-gradient(135deg, #22d3ee, #2563eb);
+}
+.fa-message {
+  color: #fbcfe8 !important; /* Soft Pink */
+}
+
+.fa-chart-line {
+  color: #1e1e1e !important;
+}
+
+.fa-fire {
+  color: #fff !important;
+}
+
+.fa-face-smile {
+  color: #ecfeff !important;
+}
+.kpi h6,
+.kpi h2 {
+  color: #ffffff;
+}
+/* ===== FILTERS ===== */
+.filters-row {
+  background: linear-gradient(
+    135deg,
+    rgba(31, 34, 79, 0.8),
+    rgba(58, 22, 95, 0.8)
+  );
+  padding: 15px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  backdrop-filter: blur(8px);
+}
+
+.filter-select {
+  background-color: rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}
+
+.filter-select:focus {
+  background-color: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  border-color: #ec4899;
+  box-shadow: 0 0 0 0.2rem rgba(236, 72, 153, 0.35);
+}
+
+/* option color fix */
+.filter-select option {
+  background-color: #1f224f;
+  color: #fff;
+}
+/* ===== CHART CARDS ===== */
+.chart-card {
+  background: linear-gradient(135deg, #1f224f, #3a165f, #5b0f4e);
+  border-radius: 20px;
+  padding: 14px;
+  min-height: 420px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  transition: all 0.35s ease;
+}
+
+/* Hover effect */
+.chart-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Plotly inside fix */
+.chart-card .js-plotly-plot {
+  border-radius: 14px;
+}

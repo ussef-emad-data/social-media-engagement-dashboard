@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Social Media Engagement Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Plotly -->
+    <script src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="bg-dark text-light">
+    <nav class="navbar dashboard-navbar px-4 py-5">
+      <div
+        class="container-fluid d-flex justify-content-between align-items-center"
+      >
+        <span class="navbar-brand dashboard-title d-flex gap-2 fw-bold">
+          <div class="icon"><i class="fa-solid fa-chart-pie"></i></div>
+          Social Media Engagement Dashboard
+        </span>
+
+        <span class="dashboard-subtitle">Data Analysis & Visualization</span>
+      </div>
+    </nav>
+
+    <div class="container-fluid p-4">
+      <!-- KPIs -->
+      <div class="w-75 d-flex flex-wrap">
+        <div class="all-sta row mb-4 text-black w-100">
+          <div
+            class="sta d-flex justify-content-center lign-items-center gap-2 rounded-3 bg-secondary"
+          >
+            <div class="icon d-flex align-items-center">
+              <i class="fa-solid fa-message text-black fs-1"></i>
+            </div>
+
+            <div>
+              <div class="kpi">
+                <h6 class="fs-3 mb-0">Total Posts</h6>
+                <h2 id="kpi-posts"></h2>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="sta d-flex justify-content-center bg-warning align-items-center gap-2 rounded-3"
+          >
+            <div class="icon d-flex">
+              <i class="fa-solid fa-chart-line text-black fs-1"></i>
+            </div>
+            <div class="kpi">
+              <h6 class="fs-3">Avg Engagement</h6>
+              <h2 id="kpi-eng"></h2>
+            </div>
+          </div>
+          <div
+            class="sta d-flex justify-content-center bg-danger align-items-center gap-2 rounded-3"
+          >
+            <div class="icon d-flex">
+              <i class="fa-solid fa-fire text-black fs-1"></i>
+            </div>
+            <div class="kpi">
+              <h6 class="fs-4 mb-0">High Engagement</h6>
+              <h2 id="kpi-high"></h2>
+            </div>
+          </div>
+          <div
+            class="sta d-flex justify-content-center bg-info align-items-center gap-2 rounded-3"
+          >
+            <div class="icon d-flex">
+              <i class="fa-solid fa-face-smile text-black fs-1"></i>
+            </div>
+            <div class="kpi">
+              <h6 class="fs-4 mb-0">Avg Sentiment</h6>
+              <h2 id="kpi-sent"></h2>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <!-- Filters -->
+        <div class="row mb-4 w-100 filters-row">
+          <div class="col-md-3">
+            <select
+              id="platformFilter"
+              class="form-select filter-select"
+            ></select>
+          </div>
+          <div class="col-md-3">
+            <select id="engagementFilter" class="form-select filter-select">
+              <option value="All">All Engagement</option>
+              <option value="High">High</option>
+              <option value="Low">Low</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <!-- Charts -->
+      <div class="row g-4 charts-row">
+        <div class="col-md-6">
+          <div class="chart-card" id="engagementDist"></div>
+        </div>
+        <div class="col-md-6">
+          <div class="chart-card" id="platformChart"></div>
+        </div>
+        <div class="col-md-6">
+          <div class="chart-card" id="textVsEng"></div>
+        </div>
+        <div class="col-md-6">
+          <div class="chart-card" id="pcaChart"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
